@@ -180,8 +180,8 @@ With the target in the inputs, a handful of samples already gives high R². Leak
 ## ⚙️ Setup
 
 ```bash
-git clone <your-repo-url>
-cd <your-repo-name>
+git clone https://github.com/Shadabk-56/Urban-Air-Quality-ML-Pipeline.git
+cd Urban-Air-Quality-ML-Pipeline
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
