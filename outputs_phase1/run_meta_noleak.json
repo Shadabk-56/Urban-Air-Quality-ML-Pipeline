@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "args": {
+    "stations": [
+      "Combined"
+    ],
+    "raw_dir": "data/raw",
+    "out": "outputs",
+    "window": 1,
+    "skip_lstm": false,
+    "sensitivity": false,
+    "no_target_input": true
+  }
+}

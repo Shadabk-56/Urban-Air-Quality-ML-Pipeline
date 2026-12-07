@@ -1,0 +1,31 @@
+shape: (15687, 10)
+missing: 0
+value range per column (min,max):
+            min    max
+O3       -1.000  0.866
+SO       -1.000  0.870
+PM10     -0.996  0.996
+PM2.5    -0.996  0.996
+NO2      -1.000  0.818
+CO       -1.000  0.962
+WS       -1.000  0.829
+WD       -1.000  1.000
+Temp     -1.000  0.968
+Humidity -1.000  1.000
+
+PM10 == PM2.5 in 100.0% of rows; Pearson r = 1.0
+
+Lag-1 / lag-24 autocorrelation (ordered hourly data would be >0.5 for PM, Temp, Humidity):
+           lag1  lag24
+O3        0.012  0.011
+SO        0.004 -0.010
+PM10     -0.002  0.012
+PM2.5    -0.002  0.012
+NO2      -0.006 -0.004
+CO        0.006  0.018
+WS       -0.005 -0.004
+WD       -0.003 -0.017
+Temp      0.017 -0.004
+Humidity -0.006 -0.003
+
+No datetime/station column present -> cannot build time windows or per-station models.

@@ -1,0 +1,10 @@
+,R2,R2,R2,R2,RMSE,RMSE,RMSE,RMSE
+station,Combined,Combined,Combined,Combined,Combined,Combined,Combined,Combined
+target,CO,O3,PM10,PM2.5,CO,O3,PM10,PM2.5
+model,,,,,,,,
+AdaBoost,0.982,0.995,0.976,0.976,0.008,0.011,0.012,0.012
+KNN,0.829,0.977,0.944,0.944,0.026,0.023,0.018,0.018
+LSTM,1.0,1.0,1.0,1.0,0.001,0.001,0.001,0.001
+MLP,0.999,1.0,0.999,0.999,0.002,0.002,0.002,0.002
+RandomForest,0.997,1.0,1.0,1.0,0.003,0.0,0.001,0.001
+SVR,0.749,0.891,0.805,0.805,0.031,0.051,0.034,0.034

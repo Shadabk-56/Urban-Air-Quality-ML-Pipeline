@@ -1,0 +1,7 @@
+target,variant,mean_spearman
+CO,naive,0.8992592592592591
+CO,dedup,0.8560846560846561
+O3,naive,1.0
+O3,dedup,1.0
+PM2.5,naive,0.982010582010582
+PM2.5,dedup,0.982010582010582
